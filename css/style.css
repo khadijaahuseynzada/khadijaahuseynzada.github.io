@@ -975,6 +975,7 @@ h2 {
   }
 
   .hero-visual {
+    order: -1;
     width: min(82%, 390px);
     justify-self: center;
   }
